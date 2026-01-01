@@ -49,6 +49,10 @@ function render() {
 }
 
 async function addTodo(title) {
+  let error = {}
+  if(!title) {
+    error
+  }
   const res = await fetch(API, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
