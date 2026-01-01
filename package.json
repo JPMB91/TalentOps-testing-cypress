@@ -5,7 +5,10 @@
   "scripts": {
     "start:api": "json-server --watch db.json --port 3000",
     "start:static": "http-server public -p 8080 -c-1",
-    "start": "concurrently \"json-server --watch db.json --port 3000\" \"node server.js\""
+    "start": "concurrently \"json-server --watch db.json --port 3000\" \"node server.js\"",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test:e2e": "cypress run --spec 'cypress/integration/**/*.spec.js'"
   },
   "keywords": [],
   "author": "",
