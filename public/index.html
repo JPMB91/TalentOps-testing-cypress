@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo List - E2E Express</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Todo List</h1>
+
+    <form id="new-todo-form">
+      <input data-cy="new-todo-input" id="new-todo" placeholder="Nueva tarea..." required />
+      <button data-cy="add-todo-btn" type="submit">Agregar</button>
+    </form>
+
+    <div class="filters">
+      <button data-cy="filter-all" class="filter-btn" data-filter="all">Todas</button>
+      <button data-cy="filter-active" class="filter-btn" data-filter="active">Activas</button>
+      <button data-cy="filter-completed" class="filter-btn" data-filter="completed">Completadas</button>
+    </div>
+
+    <ul data-cy="todo-list" id="todo-list"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
